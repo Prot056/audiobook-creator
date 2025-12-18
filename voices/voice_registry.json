@@ -1,0 +1,10 @@
+{
+  "narrator": {
+    "name": "narrator",
+    "voice_type": "audio_sample",
+    "path": "D:\\jxg\\books\\audiobook_studio3\\voices\\audio_samples\\narrator",
+    "audio_file": "D:\\jxg\\books\\audiobook_studio3\\voices\\audio_samples\\narrator\\female_narrator1.mp3",
+    "language": "hi",
+    "description": ""
+  }
+}

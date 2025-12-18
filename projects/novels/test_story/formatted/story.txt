@@ -1,0 +1,97 @@
+[narrator: neutral]
+एक समय की बात है, एक छोटे से गांव में दो दोस्त रहते थे।
+
+[pause: 0.5s]
+
+[narrator: calm]
+उनका नाम था राहुल और प्रिया। दोनों बचपन से साथ खेलते और पढ़ते थे।
+
+[pause: 1s]
+
+[character: "Hero" | emotion: excited]
+"प्रिया, आज मौसम बहुत अच्छा है। चलो पहाड़ी पर चलते हैं!"
+
+[pause: 0.3s]
+
+[character: "Heroine" | emotion: calm]
+"हां राहुल, यह एक अच्छा विचार है। लेकिन पहले माँ से पूछ लेते हैं।"
+
+[pause: 0.5s]
+
+[narrator: neutral]
+दोनों ने अपने घर जाकर अनुमति ली और फिर पहाड़ी की ओर चल पड़े।
+
+[pause: 0.5s]
+
+[character: "Hero" | emotion: excited]
+"देखो प्रिया, कितना सुंदर दृश्य है यहां से!"
+
+[pause: 0.3s]
+
+[character: "Heroine" | emotion: excited]
+"वाह! पूरा गांव दिख रहा है। कितना खूबसूरत!"
+
+[pause: 1s]
+
+[narrator: calm]
+अचानक आसमान में बादल छा गए और बारिश शुरू हो गई।
+
+[pause: 0.5s]
+
+[character: "Heroine" | emotion: fearful]
+"राहुल, बारिश आ गई! हमें जल्दी वापस जाना चाहिए।"
+
+[pause: 0.3s]
+
+[character: "Hero" | emotion: calm]
+"चिंता मत करो प्रिया। वो देखो, एक गुफा है। चलो वहां रुक जाते हैं।"
+
+[pause: 0.5s]
+
+[narrator: neutral]
+दोनों ने गुफा में शरण ली और बारिश रुकने का इंतजार किया।
+
+[pause: 0.5s]
+
+[character: "Hero" | emotion: calm]
+"बारिश की आवाज कितनी अच्छी लगती है, है ना?"
+
+[pause: 0.3s]
+
+[character: "Heroine" | emotion: calm]
+"हां, प्रकृति का यह संगीत बहुत मधुर है।"
+
+[pause: 1.5s]
+
+[narrator: calm]
+थोड़ी देर बाद बारिश रुक गई और सूरज निकल आया। 
+
+[pause: 0.5s]
+
+[narrator: excited]
+आसमान में एक सुंदर इंद्रधनुष दिखाई दिया।
+
+[pause: 0.3s]
+
+[character: "Heroine" | emotion: excited]
+"राहुल, देखो! इंद्रधनुष! कितना सुंदर है!"
+
+[pause: 0.3s]
+
+[character: "Hero" | emotion: excited]
+"यह तो जादू जैसा है! आज का दिन बहुत खास हो गया।"
+
+[pause: 0.5s]
+
+[narrator: neutral]
+और इस तरह, दोनों दोस्त खुशी से घर वापस लौटे।
+
+[pause: 0.5s]
+
+[narrator: calm]
+उनकी यह याद हमेशा उनके दिल में रही।
+
+[pause: 1.5s]
+
+[narrator: neutral]
+कहानी समाप्त।

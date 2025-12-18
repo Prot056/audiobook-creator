@@ -1,0 +1,3 @@
+ye change tum tab karnna jab main kahunga-->
+1. you have to manage the RVC's and assets correctly since rvc's need pure speaker voice toh pahle jab rvc wale speakers ki audio generate ho jaye toh unko rvc mein convert karna hai.
+2. har audio chunk jab convert ho jaye toh har audio chunk uske repected audio_chunk ke name se assets/sfx dalna hai and  then compiling.

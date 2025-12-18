@@ -1,0 +1,33 @@
+# Ignore generated chunks (runtime junk)
+projects/**/chunks/
+
+# Ignore final audio output (stored on Drive)
+projects/**/output/
+
+# Python junk
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.log
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# TTS / cache
+.local/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Explicitly keep formatted text at any depth
+!projects/**/formatted/**

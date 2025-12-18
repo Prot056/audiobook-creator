@@ -1,0 +1,25 @@
+audiobook_studio(root folder)
+venv
+then comes a all voices folder where there will be ->
+    -cloned voice #the voices that i will train
+    -downloaded voices #the voices that i will download from online
+ then comes a voice_trainer folder where i will train voices (originally pahle mujhe lgta tha ki 10-15 sec ki audio clip deke ek new voice banegi jiske liye maine cloned boices folder bnaya tha jisme ye wali voices jati but phir pta chal ki no voices are cloned new voices are just trained so this folder will be for training voices)
+ then comes book folder, novel folder and deep researches folder-
+    - inka funda tha ki inke andar jaise XYZ ek hai(book/novel/deep researches) 
+    - phir uske respected folder mein uska respected preformatted text(jahan pe emotions, charcter voice, character dialoges and more things would be given as required)
+    -phir ek file hogi jahan pe uske repected characters ke liye unke voices assigned hogi and unn voices ka neutral behaviour and dono ke liye ek file (i was thinnking of json)
+    -phir ek output folder jisme generated audiobook ayegi
+    - and ek chunks folder hoga which will store audios of generated chunks and at the end all audios from this folder will be compiled andstored into output folder with their title
+    -and like unme ek ch(or any other according to the thing) ka folder ho sakta hai jisme preformattted text hoga
+then comes studio folder-
+    - yahan pe pura ka pura audiobook creation ka code likha jayega 
+    - it will manage from emotions to compiling to audiobook creations to a voice manager(voice will be not trained here, isme voices ko unke diye hue parameters ke hisab se adjust kiya jayega and more things) 
+
+then comes assets folder-
+    -yahan pe thode se bg musics or sfx rakh dunga main agar mera man kara toh and let the ai assign where to use what and in the studio iska code hoga ki how to integrate these assets(if requested)
+then comes pdf controller app-
+    -isko maine pahle hi bna liya hai so no prblm in it 
+    -it has many higly advance features in itself too
+and the main feature of this audiobook_studio will be that it will genearte audiobooks from coqui TTS in many languages(jiss language mein maangi jaye ofcourse) and mere liye primarily hindi and english
+
+if possible focus on python(sgr jarurui pade toh any other language is also accepted) only no need for gui have a total terminal based gui 
